@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h2 align="center">Student Registration Form</h2>
+    <hr>
+    <form action="submit.html" method="post">
+        <label>Full Name:</label>
+        <input type="text" name="name" placeholder="Enter your full name" required>
+        <br><br>
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter valid email address" required>
+        <br><br>
+        <label>Password:</label>
+        <input type="password" name="password" placeholder="Enter password" required>
+        <br><br>
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+        <label>Course:</label>
+        <select name="course" required>
+            <option value="">-- Select Course --</option>
+            <option value="B.Tech">B.Tech</option>
+            <option value="BCA">BCA</option>
+            <option value="MCA">MCA</option>
+            <option value="MBA">MBA</option>
+        </select>
+        <br><br>
+        <label>Contact No:</label>
+        <input type="tel" name="contact" placeholder="Enter phone number" required>
+        <br><br>
+        <label>Address:</label>
+        <br>
+        <textarea name="address" rows="4" cols="30" placeholder="Enter your address"></textarea>
+        <br><br>
+        <button type="submit">Register</button>
+        <button type="reset">Clear</button>
+    </form>
+    <hr>
+    <center>
+        <p>&copy; 2026 Student Registration Portal</p>
+    </center>
+</body>
+</html>

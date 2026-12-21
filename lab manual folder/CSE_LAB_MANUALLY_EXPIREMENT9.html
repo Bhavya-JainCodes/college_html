@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Product Grid</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+        .container {
+            width: 95%;
+            min-height: 205px;
+            margin: 15px auto;
+            padding: 15px 8px;
+            border: 2px solid #333;
+            background-color: #f5f5f5;
+        }
+        h2 {
+            text-align: center;
+            font-size: 16px;
+            margin-bottom: 12px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+        }
+        .product-card {
+            background-color: white;
+            padding: 12px 8px;
+            text-align: center;
+            border-radius: 7px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
+        }
+        .product-card img {
+            width: 100%;
+            height: 18px;
+            object-fit: contain;
+            font-size: 10px;
+        }
+        .product-card h3 {
+            font-size: 11px;
+            margin: 5px 0;
+        }
+        .product-card p {
+            font-size: 9px;
+            color: #777;
+            margin-bottom: 5px;
+        }
+        .price {
+            font-size: 9px;
+            font-weight: bold;
+        }
+        @media (max-width: 1024px) {
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 600px) {
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+            .container {
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Responsive Product Grid</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="product1.jpg" alt="Product 1">
+                <h3>Product 1</h3>
+                <p>High-quality item with great features.</p>
+                <div class="price">₹499</div>
+            </div>
+            <div class="product-card">
+                <img src="product2.jpg" alt="Product 2">
+                <h3>Product 2</h3>
+                <p>Durable and stylish for daily use.</p>
+                <div class="price">₹799</div>
+            </div>
+            <div class="product-card">
+                <img src="product3.jpg" alt="Product 3">
+                <h3>Product 3</h3>
+                <p>Lightweight and comfortable.</p>
+                <div class="price">₹1,299</div>
+            </div>
+            <div class="product-card">
+                <img src="product4.jpg" alt="Product 4">
+                <h3>Product 4</h3>
+                <p>Trendy design with premium quality.</p>
+                <div class="price">₹999</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

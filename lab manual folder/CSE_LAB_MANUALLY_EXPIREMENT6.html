@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - Product Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f6fa;
+            margin: 10px;
+            padding: 10px;
+            border: 1px solid black;
+        }
+        .header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 8px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .product {
+            width: 220px;
+            margin: 10px auto;
+            padding: 6px;
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .product img {
+            width: 100%;
+            height: 110px;
+            object-fit: cover;
+        }
+        .product h3 {
+            font-size: 12px;
+            margin: 5px 0;
+        }
+        .product p {
+            font-size: 9px;
+            color: gray;
+            margin: 5px 0;
+        }
+        .price {
+            color: green;
+            font-size: 11px;
+            font-weight: bold;
+        }
+        .old-price {
+            color: gray;
+            text-decoration: line-through;
+            font-size: 10px;
+        }
+        button {
+            width: 100%;
+            height: 23px;
+            background-color: #0066cc;
+            color: white;
+            border: none;
+            margin-top: 8px;
+            padding: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        ShopEasy
+    </div>
+    <div class="product">
+        <img src="data:image/jpeg;base64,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" alt="Classic Cotton T-Shirt" height="1000px" width="200px">
+        <h3>Classic Cotton T-Shirt</h3>
+        <p>
+            Soft, breathable cotton. Regular fit.
+            Available in multiple colors.
+        </p>
+        <span class="price">₹799</span>
+        <span class="old-price">₹1,499</span>
+
+        <button>Add to Cart</button>
+    </div>
+</body>
+</html>
